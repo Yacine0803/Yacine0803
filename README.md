@@ -35,7 +35,7 @@ Je suis **Yacine**, étudiant en **Licence 3 IAGE** (Informatique et Application
 - 💻 Je développe des applications en **Java** (Maven, IntelliJ IDEA) avec des bases de données **MySQL**.
 - 📚 Ma formation couvre les bases de données, l'algorithmique, les réseaux, la recherche opérationnelle, la logique numérique, ainsi que la gestion (mathématiques financières, comptabilité analytique).
 - 🛠️ Mon projet actuel : **GestionEtudiant**, une application de gestion d'étudiants avec accès à une base de données.
-- 🎯 Je cherche un **stage en développement web et gestion à Dakar** pour mettre mes compétences en pratique et progresser auprès de professionnels.
+- 🎯 Je cherche un **- 🎯 Je cherche un **stage en développement web et gestion** pour mettre mes compétences en pratique et progresser auprès de professionnels.
 - 🌱 J'apprends en construisant des projets concrets et en m'améliorant à chaque étape.
 
 ### 🇬🇧 English
@@ -45,7 +45,7 @@ I'm **Yacine**, a third-year **IAGE** student (Computer Science Applied to Busin
 - 💻 I build applications in **Java** (Maven, IntelliJ IDEA) with **MySQL** databases.
 - 📚 My studies cover databases, algorithms, networking, operations research and digital logic, as well as business management (financial mathematics, cost accounting).
 - 🛠️ My current project: **GestionEtudiant**, a student management application connected to a database.
-- 🎯 I'm looking for a **web development and management internship in Dakar** to apply my skills and learn from professionals.
+- 🎯 I'm looking for a - 🎯 I'm looking for a **web development and management internship** to apply my skills and learn from professionals.
 - 🌱 I learn by building real projects and improving at every step.
 
 ---
