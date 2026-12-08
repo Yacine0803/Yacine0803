@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0b3c49,100:00e5ff&height=220&section=header&text=Yacine&fontSize=72&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Étudiant%20en%20L3%20IAGE%20•%20Développeur%20en%20devenir&descAlignY=62&descSize=18&descColor=7df9ff" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0b3c49,100:00e5ff&height=220&section=header&text=Yacine&fontSize=72&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Étudiante%20en%20L3%20IAGE%20•%20Développeuse%20en%20devenir&descAlignY=62&descSize=18&descColor=7df9ff" width="100%" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Salut+%F0%9F%91%8B+je+suis+Yacine;Étudiant+à+l'ISI,+Sénégal;Passionné+de+Java,+PHP+%26+bases+de+données;À+la+recherche+d'un+stage)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Salut+%F0%9F%91%8B+je+suis+Yacine;Étudiante+à+l'ISI,+Sénégal;Passionnée+de+Java,+PHP+%26+bases+de+données;À+la+recherche+d'un+stage)](https://git.io/typing-svg)
 
 ![Profile views](https://komarev.com/ghpvc/?username=Yacine0803&color=00e5ff&style=flat-square&labelColor=0d1117)
 
@@ -26,11 +26,11 @@
 
 ---
 
-## 👨‍💻 À propos de moi
+## 👩‍💻 À propos de moi
 
 ### 🇫🇷 Français
 
-Je suis **Yacine**, étudiant en **Licence 3 IAGE** (Informatique et Applications à la Gestion des Entreprises) à l'**Institut Supérieur d'Informatique (ISI)**, au Sénégal.
+Je suis **Yacine**, étudiante en **Licence 3 IAGE** (Informatique et Applications à la Gestion des Entreprises) à l'**Institut Supérieur d'Informatique (ISI)**, au Sénégal.
 
 - 💻 Je développe des applications en **Java** (Maven, IntelliJ IDEA) et en **PHP** pour le web, avec des bases de données **MySQL**.
 - 📚 Ma formation couvre les bases de données, l'algorithmique, les réseaux, la recherche opérationnelle, la logique numérique, ainsi que la gestion (mathématiques financières, comptabilité analytique).
@@ -64,6 +64,7 @@ I'm **Yacine**, a third-year **IAGE** student (Computer Science Applied to Busin
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Yacine0803-0d1117?style=for-the-badge&logo=github&logoColor=00e5ff&labelColor=0d1117&color=00e5ff)](https://github.com/Yacine0803)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yacine%20Ndiaye-0d1117?style=for-the-badge&logo=linkedin&logoColor=00e5ff&labelColor=0d1117&color=00e5ff)](https://www.linkedin.com/in/yacine-ndiaye-8416b1418/)
 
 </div>
 
