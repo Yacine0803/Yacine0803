@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Salut+%F0%9F%91%8B+je+suis+Yacine;Étudiant+à+l'ISI,+Sénégal;Passionné+de+Java+%26+bases+de+données;À+la+recherche+d'un+stage+à+Dakar)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Salut+%F0%9F%91%8B+je+suis+Yacine;Étudiant+à+l'ISI,+Sénégal;Passionné+de+Java,+PHP+%26+bases+de+données;À+la+recherche+d'un+stage)](https://git.io/typing-svg)
 
 ![Profile views](https://komarev.com/ghpvc/?username=Yacine0803&color=00e5ff&style=flat-square&labelColor=0d1117)
 
@@ -14,7 +14,7 @@
 
 <div align="center">
 
-![Skills](https://skillicons.dev/icons?i=java,maven,mysql,git,github,idea&theme=dark)
+![Skills](https://skillicons.dev/icons?i=java,php,mysql,maven,git,github,idea&theme=dark)
 
 </div>
 
@@ -32,20 +32,20 @@
 
 Je suis **Yacine**, étudiant en **Licence 3 IAGE** (Informatique et Applications à la Gestion des Entreprises) à l'**Institut Supérieur d'Informatique (ISI)**, au Sénégal.
 
-- 💻 Je développe des applications en **Java** (Maven, IntelliJ IDEA) avec des bases de données **MySQL**.
+- 💻 Je développe des applications en **Java** (Maven, IntelliJ IDEA) et en **PHP** pour le web, avec des bases de données **MySQL**.
 - 📚 Ma formation couvre les bases de données, l'algorithmique, les réseaux, la recherche opérationnelle, la logique numérique, ainsi que la gestion (mathématiques financières, comptabilité analytique).
 - 🛠️ Mon projet actuel : **GestionEtudiant**, une application de gestion d'étudiants avec accès à une base de données.
-- 🎯 Je cherche un **- 🎯 Je cherche un **stage en développement web et gestion** pour mettre mes compétences en pratique et progresser auprès de professionnels.
+- 🎯 Je cherche un **stage en développement web et gestion** pour mettre mes compétences en pratique et progresser auprès de professionnels.
 - 🌱 J'apprends en construisant des projets concrets et en m'améliorant à chaque étape.
 
 ### 🇬🇧 English
 
 I'm **Yacine**, a third-year **IAGE** student (Computer Science Applied to Business Management) at the **Institut Supérieur d'Informatique (ISI)** in Senegal.
 
-- 💻 I build applications in **Java** (Maven, IntelliJ IDEA) with **MySQL** databases.
+- 💻 I build applications in **Java** (Maven, IntelliJ IDEA) and **PHP** for the web, with **MySQL** databases.
 - 📚 My studies cover databases, algorithms, networking, operations research and digital logic, as well as business management (financial mathematics, cost accounting).
 - 🛠️ My current project: **GestionEtudiant**, a student management application connected to a database.
-- 🎯 I'm looking for a - 🎯 I'm looking for a **web development and management internship** to apply my skills and learn from professionals.
+- 🎯 I'm looking for a **web development and management internship** to apply my skills and learn from professionals.
 - 🌱 I learn by building real projects and improving at every step.
 
 ---
@@ -70,3 +70,5 @@ I'm **Yacine**, a third-year **IAGE** student (Computer Science Applied to Busin
 ---
 
 <div align="center">✨ Merci de votre visite ! / Thanks for visiting! ✨</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:0b3c49,100:0d1117&height=120&section=footer" width="100%" />
